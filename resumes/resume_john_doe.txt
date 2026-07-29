@@ -1,0 +1,60 @@
+John Doe
+Email: john.doe@email.com | Phone: +1-555-0101 | LinkedIn: linkedin.com/in/johndoe
+Location: San Francisco, CA
+
+SUMMARY
+-------
+Senior Software Engineer with 7 years of experience building scalable backend systems
+and data pipelines. Strong expertise in Python, cloud infrastructure, and machine
+learning integration. Passionate about clean code, mentorship, and open-source.
+
+TECHNICAL SKILLS
+----------------
+Programming Languages : Python, Go, JavaScript, SQL
+Frameworks & Libraries: FastAPI, Django, Flask, NumPy, Pandas, Scikit-learn
+Cloud & DevOps        : AWS (EC2, S3, Lambda, RDS), Docker, Kubernetes, Terraform
+Databases             : PostgreSQL, MySQL, MongoDB, Redis
+Tools                 : Git, GitHub Actions, Jenkins, Airflow, Kafka
+
+PROFESSIONAL EXPERIENCE
+-----------------------
+Senior Software Engineer | TechCorp Inc., San Francisco, CA         2021 – Present
+- Led design and implementation of a distributed data pipeline in Python processing
+  5 million events per day using Kafka and Apache Airflow.
+- Reduced API response time by 40% by introducing Redis caching and query optimisation.
+- Mentored a team of 4 junior engineers; conducted weekly code reviews.
+- Integrated OpenAI GPT models into the company's internal knowledge-base chatbot.
+
+Software Engineer | DataStream LLC, Austin, TX                       2019 – 2021
+- Built RESTful APIs with FastAPI and PostgreSQL, serving 300k+ daily active users.
+- Automated deployment pipelines using GitHub Actions and Docker, cutting release
+  time from 2 days to 2 hours.
+- Developed Python ETL scripts to migrate 10+ years of legacy data to AWS RDS.
+
+Junior Developer | CodeBridge Solutions, Remote                      2017 – 2019
+- Maintained and extended a Django-based CMS for 50+ client websites.
+- Wrote automated tests using pytest, achieving 85% code coverage.
+
+EDUCATION
+---------
+B.S. Computer Science | University of California, Berkeley           2013 – 2017
+GPA: 3.8/4.0 | Dean's List (6 semesters)
+
+CERTIFICATIONS
+--------------
+- AWS Certified Solutions Architect – Associate (2022)
+- Google Professional Data Engineer (2023)
+
+PROJECTS
+--------
+ResumeParser (GitHub: github.com/johndoe/resumeparser)
+  Open-source Python library to extract structured data from PDF/DOCX resumes.
+  500+ GitHub stars. Uses pypdf, python-docx, and spaCy NLP.
+
+MLPipeline Toolkit
+  Internal tool for automating model training, evaluation, and deployment on AWS
+  SageMaker. Reduced model deployment time by 60%.
+
+LANGUAGES
+---------
+English (Native), Spanish (Conversational)

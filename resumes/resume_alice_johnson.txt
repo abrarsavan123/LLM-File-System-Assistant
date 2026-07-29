@@ -1,0 +1,61 @@
+Alice Johnson
+Email: alice.j@email.com | Phone: +1-555-0303 | Portfolio: alicejohnson.dev
+Location: Seattle, WA
+
+SUMMARY
+-------
+Full-Stack Software Developer with 4 years of experience building modern web
+applications from concept to deployment. Proficient in React, Node.js, and cloud
+services. Strong UX sensibility and a track record of shipping products on time.
+
+TECHNICAL SKILLS
+----------------
+Frontend     : React, Next.js, TypeScript, Tailwind CSS, Redux, Figma
+Backend      : Node.js, Express, Python (Flask), GraphQL, REST APIs
+Databases    : PostgreSQL, MongoDB, Firebase, Supabase
+Cloud / CI   : AWS (S3, CloudFront, Lambda), Vercel, GitHub Actions
+Testing      : Jest, React Testing Library, Cypress, Playwright
+Other        : Git, Docker, Agile/Scrum, Accessibility (WCAG 2.1)
+
+PROFESSIONAL EXPERIENCE
+-----------------------
+Full-Stack Developer | Horizon Digital, Seattle, WA                  2022 – Present
+- Led frontend rebuild of a SaaS dashboard from AngularJS to Next.js + TypeScript,
+  reducing initial load time by 55% and improving Lighthouse score from 48 to 94.
+- Designed and implemented GraphQL API layer with Node.js, replacing 12 fragmented
+  REST endpoints and cutting client-side data-fetching code by 40%.
+- Collaborated with designers in Figma and implemented pixel-perfect, accessible UIs.
+- Set up CI/CD pipeline (GitHub Actions + Vercel) with automated Jest and Cypress tests.
+
+Junior Developer | StartupLaunch, Remote                             2020 – 2022
+- Built a customer-facing React e-commerce storefront integrated with Stripe payments
+  and Firebase for real-time inventory updates.
+- Developed Python Flask microservice for PDF invoice generation with ReportLab.
+- Participated in daily standups, sprint planning, and retrospectives (Scrum).
+
+Web Development Intern | AgencyBlue, Portland, OR                    2019 – 2020
+- Converted 8 static HTML/CSS websites to responsive, CMS-backed sites (WordPress).
+- Improved site performance by implementing lazy loading and image optimisation.
+
+EDUCATION
+---------
+B.S. Computer Science | University of Washington, Seattle            2015 – 2019
+Minor: Human-Computer Interaction
+
+CERTIFICATIONS
+--------------
+- Meta Front-End Developer Professional Certificate (Coursera, 2022)
+- MongoDB Certified Developer Associate (2023)
+
+PROJECTS
+--------
+OpenBudget (github.com/alicejohnson/openbudget)
+  Personal finance tracker built with Next.js, Supabase, and Chart.js.
+  Features real-time updates, category tagging, and monthly trend analysis.
+
+AccessibilityAudit CLI
+  Node.js CLI tool that scans web pages for WCAG 2.1 violations using axe-core.
+
+LANGUAGES
+---------
+English (Native), French (Intermediate)

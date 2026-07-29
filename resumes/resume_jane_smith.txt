@@ -1,0 +1,69 @@
+Jane Smith
+Email: jane.smith@email.com | Phone: +1-555-0202 | GitHub: github.com/janesmith
+Location: New York, NY
+
+SUMMARY
+-------
+Machine Learning Engineer with 5 years of experience designing, training, and
+deploying production ML models. Expertise in NLP, computer vision, and MLOps.
+Committed to bridging the gap between research and real-world AI applications.
+
+TECHNICAL SKILLS
+----------------
+Languages   : Python, R, Scala
+ML / AI     : TensorFlow, PyTorch, Keras, Hugging Face Transformers, Scikit-learn,
+              XGBoost, LangChain, OpenAI API
+MLOps       : MLflow, Kubeflow, SageMaker, Vertex AI, DVC
+Data Tools  : Spark, Pandas, NumPy, Matplotlib, Seaborn, SQL, BigQuery
+DevOps      : Docker, Kubernetes, GitHub Actions, GCP, AWS
+
+PROFESSIONAL EXPERIENCE
+-----------------------
+Machine Learning Engineer | AI Innovations Ltd., New York, NY        2022 – Present
+- Designed and deployed a BERT-based document classification model achieving 94%
+  accuracy, replacing a rule-based system and saving 1,200 manual hours/month.
+- Built an end-to-end NLP pipeline in Python using Hugging Face Transformers for
+  sentiment analysis across 2M+ customer reviews per week.
+- Implemented MLflow experiment tracking and model versioning; reduced model
+  retraining time by 35%.
+- Collaborated with product team to integrate LLM-powered Q&A into the SaaS platform.
+
+Data Scientist | FinSight Analytics, New York, NY                    2020 – 2022
+- Developed time-series forecasting models (LSTM, Prophet) for financial market data,
+  improving prediction accuracy by 22% over baseline.
+- Created interactive dashboards with Plotly and Streamlit used by 50+ stakeholders.
+- Performed feature engineering and model selection for churn prediction (AUC 0.91).
+
+ML Intern | VisionTech Startup, Boston, MA                           2019 – 2020
+- Fine-tuned ResNet-50 for defect detection in manufacturing images (98.2% accuracy).
+- Labelled and augmented image dataset of 20,000 samples using Python and OpenCV.
+
+EDUCATION
+---------
+M.S. Data Science | Columbia University, New York                    2018 – 2020
+B.S. Mathematics | Boston University, Boston, MA                     2014 – 2018
+Thesis: "Attention Mechanisms in Neural Machine Translation"
+
+CERTIFICATIONS
+--------------
+- TensorFlow Developer Certificate (Google, 2021)
+- Deep Learning Specialisation (Coursera – Andrew Ng, 2020)
+- AWS Certified Machine Learning – Specialty (2023)
+
+PUBLICATIONS
+------------
+Smith J. et al. "Efficient Fine-Tuning of Large Language Models for Domain-Specific
+NLP Tasks." Proceedings of EMNLP 2023.
+
+PROJECTS
+--------
+SentimentTracker (github.com/janesmith/sentimenttracker)
+  Real-time Twitter sentiment analysis using DistilBERT + FastAPI + Redis.
+
+AutoML Dashboard
+  Streamlit app enabling non-technical users to run AutoML experiments with
+  TPOT and interpret results visually.
+
+LANGUAGES
+---------
+English (Native), Mandarin Chinese (Fluent)

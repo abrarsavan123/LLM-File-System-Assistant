@@ -1,0 +1,61 @@
+David Lee
+Email: david.lee@email.com | Phone: +1-555-0606 | LinkedIn: linkedin.com/in/davidlee
+Location: Boston, MA
+
+SUMMARY
+-------
+Java / Backend Engineer with 8 years of experience architecting microservices and
+high-throughput distributed systems. Deep expertise in Spring Boot, Apache Kafka,
+and enterprise integration patterns. Strong advocate for clean architecture and TDD.
+
+TECHNICAL SKILLS
+----------------
+Languages     : Java (11/17/21), Kotlin, Python, SQL
+Frameworks    : Spring Boot, Spring Cloud, Micronaut, Quarkus, Hibernate/JPA
+Messaging     : Apache Kafka, RabbitMQ, ActiveMQ
+Databases     : PostgreSQL, Oracle, Cassandra, Elasticsearch, Redis
+DevOps        : Docker, Kubernetes, OpenShift, Maven, Gradle, Jenkins, SonarQube
+Architecture  : Microservices, Event-Driven, CQRS, Saga Pattern, DDD
+
+PROFESSIONAL EXPERIENCE
+-----------------------
+Principal Software Engineer | EnterpriseSoft, Boston, MA             2020 – Present
+- Designed event-driven microservices architecture (40+ services) using Spring Cloud
+  and Kafka, processing 10 million orders/day for a Fortune 500 retail client.
+- Led migration from monolith to microservices, reducing time-to-market for new
+  features from 6 weeks to 3 days.
+- Introduced domain-driven design (DDD) and bounded contexts across 5 engineering teams.
+- Built a Kafka Streams application for real-time fraud detection with <100ms latency.
+- Championed test-driven development (TDD); achieved 90%+ unit test coverage across
+  all owned services using JUnit 5 and Mockito.
+
+Senior Java Developer | FinanceHub, New York, NY                     2016 – 2020
+- Developed core banking platform modules (payments, accounts) in Java/Spring Boot
+  handling $2B+ in daily transactions.
+- Optimised critical database queries (PostgreSQL + Oracle), reducing p99 latency from
+  800ms to 95ms.
+- Implemented OAuth 2.0 / OpenID Connect security layer with Spring Security.
+
+Java Developer | SoftwareFactory, Boston, MA                         2014 – 2016
+- Built REST and SOAP services integrating legacy mainframe systems with modern
+  Java Spring applications.
+
+EDUCATION
+---------
+M.S. Software Engineering | Northeastern University, Boston, MA      2012 – 2014
+B.S. Computer Engineering | University of Michigan, Ann Arbor        2008 – 2012
+
+CERTIFICATIONS
+--------------
+- Oracle Certified Professional Java SE 17 Developer (2022)
+- AWS Certified Developer – Associate (2021)
+- Confluent Certified Developer for Apache Kafka (2023)
+
+OPEN SOURCE CONTRIBUTIONS
+-------------------------
+- Apache Kafka: Fixed 3 bugs in the consumer-group rebalance protocol.
+- Spring Boot: Contributed auto-configuration for Micrometer Kafka metrics.
+
+LANGUAGES
+---------
+English (Fluent), Korean (Native)

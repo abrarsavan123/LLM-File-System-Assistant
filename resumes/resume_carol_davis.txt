@@ -1,0 +1,66 @@
+Carol Davis
+Email: carol.davis@email.com | Phone: +1-555-0505 | GitHub: github.com/caroldavis
+Location: Chicago, IL
+
+SUMMARY
+-------
+Data Engineer with 5 years of experience building robust data platforms and ETL
+pipelines at scale. Specialises in Apache Spark, dbt, and cloud-native data
+warehouses. Passionate about data quality, governance, and democratising analytics.
+
+TECHNICAL SKILLS
+----------------
+Languages        : Python, SQL, Scala, Java
+Data Platforms   : Apache Spark, Apache Kafka, Apache Airflow, dbt, Flink
+Data Warehouses  : Snowflake, BigQuery, Redshift, Databricks Delta Lake
+Cloud            : GCP (Dataflow, Pub/Sub, Cloud Composer), AWS (Glue, EMR, S3)
+Data Quality     : Great Expectations, dbt tests, Monte Carlo
+Tools            : Git, Terraform, Docker, Looker, Power BI
+
+PROFESSIONAL EXPERIENCE
+-----------------------
+Senior Data Engineer | RetailGiant Inc., Chicago, IL                 2022 – Present
+- Designed and built a real-time data lakehouse on Databricks Delta Lake ingesting
+  2TB/day of clickstream and transactional data.
+- Developed 120+ dbt models transforming raw data into analytics-ready datasets,
+  reducing analyst SQL query time by 60%.
+- Orchestrated complex workflows with Apache Airflow (200+ DAGs) with dynamic task
+  mapping and SLA monitoring.
+- Implemented data quality checks using Great Expectations, catching 98% of schema
+  drift incidents before they reached production dashboards.
+- Wrote Python ETL scripts to integrate 15 third-party data sources (Salesforce, GA4,
+  Stripe) into the central data warehouse.
+
+Data Engineer | LogiTech Analytics, Remote                           2020 – 2022
+- Built Kafka streaming pipeline to process IoT sensor events at 500k events/sec.
+- Migrated 5-year historical data from MySQL to Snowflake using Python + Spark.
+- Modelled dimensional warehouse schemas (Kimball methodology) for BI reporting.
+
+Junior Data Analyst | ConsultCo, Chicago, IL                         2018 – 2020
+- Wrote complex SQL queries and built Power BI dashboards for executive reporting.
+- Used Python (Pandas, Matplotlib) to automate weekly data quality reports.
+
+EDUCATION
+---------
+B.S. Statistics | University of Illinois Urbana-Champaign            2014 – 2018
+Minor: Computer Science
+
+CERTIFICATIONS
+--------------
+- dbt Certified Developer (2023)
+- Google Professional Data Engineer (2022)
+- Databricks Certified Associate Developer for Apache Spark (2021)
+
+PROJECTS
+--------
+DataQualityHub (github.com/caroldavis/dataqualityhub)
+  Open-source framework combining Great Expectations + dbt tests + Slack alerting
+  for comprehensive data quality monitoring.
+
+SparkBenchmark
+  Python toolkit for benchmarking Spark job performance across different cluster
+  configurations on Databricks and EMR.
+
+LANGUAGES
+---------
+English (Native), Hindi (Intermediate)

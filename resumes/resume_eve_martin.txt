@@ -1,0 +1,72 @@
+Eve Martin
+Email: eve.martin@email.com | Phone: +1-555-0707 | Portfolio: evemartin.io
+Location: Denver, CO
+
+SUMMARY
+-------
+Cybersecurity Engineer with 5 years of experience in application security, cloud
+security, and incident response. Skilled at identifying vulnerabilities, building
+secure SDLC pipelines, and driving security culture across engineering teams.
+CEH and OSCP certified. Fluent in Python for automation and security tooling.
+
+TECHNICAL SKILLS
+----------------
+Security Domains: Application Security (AppSec), Cloud Security, Penetration Testing,
+                  SAST/DAST, Threat Modelling, Incident Response, SOC
+Security Tools  : Burp Suite, Metasploit, Nmap, Wireshark, OWASP ZAP, Semgrep,
+                  Snyk, Trivy, Falco, AWS GuardDuty, Splunk, Wazuh
+Languages       : Python, Bash, PowerShell, SQL, Go (basic)
+Cloud Security  : AWS Security Hub, GCP Security Command Center, Azure Defender
+Frameworks      : OWASP Top 10, NIST CSF, SOC 2, CIS Benchmarks, MITRE ATT&CK
+
+PROFESSIONAL EXPERIENCE
+-----------------------
+Senior Security Engineer | SecureCloud Corp., Denver, CO             2022 – Present
+- Built and maintained a DevSecOps pipeline integrating SAST (Semgrep), DAST (ZAP),
+  SCA (Snyk), and IaC scanning (Checkov) across 80+ GitHub repos.
+- Conducted penetration tests on internal web apps and APIs, discovering and remediating
+  15 critical vulnerabilities including SSRF, SQL injection, and JWT bypass.
+- Led threat modelling workshops for 6 new product features using STRIDE methodology.
+- Automated security compliance checks with Python scripts against CIS Benchmarks,
+  reducing manual audit time by 70%.
+- Responded to and contained 3 security incidents, coordinating cross-team remediation.
+
+Security Engineer | DataGuard Inc., Remote                           2019 – 2022
+- Implemented AWS security baseline: GuardDuty, Security Hub, Config Rules, and
+  SCPs across a 50-account AWS Organisation.
+- Developed a Python-based SIEM ingestion pipeline processing 500GB/day of log data
+  into Splunk for real-time alerting.
+- Trained 120+ developers on secure coding practices and OWASP Top 10 vulnerabilities.
+
+Security Analyst | NetWatch, Denver, CO                              2018 – 2019
+- Monitored SIEM alerts, triaged incidents, and performed root-cause analysis.
+- Performed vulnerability assessments on internal network assets.
+
+EDUCATION
+---------
+B.S. Cybersecurity | University of Denver                            2014 – 2018
+Minor: Forensic Computing
+
+CERTIFICATIONS
+--------------
+- Offensive Security Certified Professional (OSCP) – 2022
+- Certified Ethical Hacker (CEH) – EC-Council, 2020
+- AWS Certified Security – Specialty, 2023
+- GIAC Security Essentials (GSEC) – 2019
+
+PROJECTS
+--------
+PySecScan (github.com/evemartin/pysecscan)
+  Python framework that orchestrates Semgrep, Bandit, and Safety checks in a
+  unified CLI, with JSON/HTML report generation.
+
+CloudPosture
+  Automated AWS posture assessment tool (Python + Boto3) that generates compliance
+  reports against CIS AWS Foundations Benchmark v2.
+
+CTF Achievements
+  Top 5% on HackTheBox; 1st place at BSides Denver 2022 CTF (web category).
+
+LANGUAGES
+---------
+English (Native), German (Basic)

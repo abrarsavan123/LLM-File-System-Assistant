@@ -1,0 +1,65 @@
+Bob Williams
+Email: bob.williams@email.com | Phone: +1-555-0404 | LinkedIn: linkedin.com/in/bobwilliams
+Location: Austin, TX
+
+SUMMARY
+-------
+DevOps / Platform Engineer with 6 years of experience designing and operating
+large-scale cloud infrastructure. Expert in Kubernetes, Terraform, and building
+reliable CI/CD systems. Committed to automation, observability, and SRE principles.
+
+TECHNICAL SKILLS
+----------------
+Infrastructure  : AWS, GCP, Azure, Terraform, Pulumi, CloudFormation
+Containers      : Kubernetes (EKS, GKE), Helm, Docker, containerd
+CI/CD           : GitHub Actions, GitLab CI, Jenkins, ArgoCD, Flux
+Observability   : Prometheus, Grafana, ELK Stack, Datadog, PagerDuty
+Scripting       : Bash, Python, Go
+Security        : IAM, Secrets Manager, Vault, OPA/Gatekeeper, SAST/DAST tools
+
+PROFESSIONAL EXPERIENCE
+-----------------------
+Senior DevOps Engineer | CloudPeak Systems, Austin, TX               2021 – Present
+- Architected and managed a multi-region EKS cluster serving 1,000+ microservices
+  with 99.99% uptime SLA.
+- Reduced AWS infrastructure costs by 30% by right-sizing EC2 instances and
+  implementing Spot Instance strategies using Python automation scripts.
+- Built a GitOps-based deployment workflow using ArgoCD and Helm, reducing
+  deployment errors by 70% and deployment frequency from weekly to on-demand.
+- Established full-stack observability with Prometheus + Grafana dashboards and
+  automated alerting via PagerDuty.
+
+DevOps Engineer | FinTech Partners, Dallas, TX                       2018 – 2021
+- Migrated monolithic application to Kubernetes, enabling independent scaling of
+  12 services and reducing provisioning time from 4 hours to 8 minutes.
+- Authored Terraform modules to standardise VPC, RDS, and ECS configurations across
+  5 engineering teams.
+- Implemented automated security scanning (Snyk, Trivy) in CI pipelines.
+
+Systems Administrator | RetailNet, Houston, TX                       2016 – 2018
+- Managed on-premise VMware infrastructure (200+ VMs) and hybrid AWS environment.
+- Automated routine maintenance tasks with Python and Bash, saving 15 hours/week.
+
+EDUCATION
+---------
+B.S. Information Technology | Texas A&M University, College Station  2012 – 2016
+
+CERTIFICATIONS
+--------------
+- Certified Kubernetes Administrator (CKA) – CNCF, 2021
+- AWS Certified DevOps Engineer – Professional, 2022
+- HashiCorp Certified: Terraform Associate, 2023
+
+PROJECTS
+--------
+k8s-cost-analyzer (github.com/bobwilliams/k8s-cost-analyzer)
+  Python + Go tool that analyses Kubernetes workloads and recommends resource
+  right-sizing to reduce cloud spend.
+
+TerraFactory
+  Internal Terraform module registry with versioning, documentation, and automated
+  testing via Terratest.
+
+LANGUAGES
+---------
+English (Native)
